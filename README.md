@@ -31,4 +31,4 @@ The dataset has now been cleaned, structured, and prepared for machine learning.
 
 ## ✍️ Author
 
-Created by Jojo 🌟 (12-year-old data analyst in training!)
+Created by Jomana
